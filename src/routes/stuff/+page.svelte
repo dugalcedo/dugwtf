@@ -8,3 +8,9 @@
 <a href="/stuff/movieguessr">MovieGuessr</a>
 <br>
 <a href="/stuff/cityguessr">CityGuessr</a>
+
+<br>
+<br>
+
+<h3>Other</h3>
+<a href="/snus">Snuspriser i Sverige</a>

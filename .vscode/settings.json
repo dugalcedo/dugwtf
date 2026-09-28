@@ -25,7 +25,8 @@
         "statusBar.debuggingBackground": "#000000",
         "statusBar.debuggingForeground": "#e7e7e7",
         "activityBar.activeBorder": "#e7e7e7",
-        "activityBarTop.activeBorder": "#e7e7e7"
+        "activityBarTop.activeBorder": "#e7e7e7",
+        "statusBar.inactiveBackground": "#000000"
     },
     "peacock.color": "black",
     "postman.settings.dotenv-detection-notification-visibility": false
