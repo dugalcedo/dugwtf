@@ -26,6 +26,7 @@
 
 <style>
     #LOGO {
-        width: 150px;
+        width: 110px;
+        margin-bottom: -10px;
     }
 </style>

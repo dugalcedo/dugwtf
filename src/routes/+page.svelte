@@ -1,7 +1,4 @@
 <script>
-    import { makeMoreReadable } from "../lib/clientUtils/makeMoreReadable";
-    import { dugAudioUrl } from "../lib/clientData/dugs";
-
     const age = (() => {
         const now = new Date()
         const born = new Date('1992-06-03')
@@ -17,11 +14,8 @@
 
 <section id="HOME_PAGE">
     <div class="float"><img src="/images/moose_suburb.png" alt="anthropomorphic cartoon moose"></div>
-    <p use:makeMoreReadable>
+    <p>
         i'm dug the moose. i make music and websites. i'm a {age} year old neurodivergent gay guy from california, living in sweden. i currently work as a web development tutor. if you'd like help learning web development, feel free to <a href="/contact">contact me</a>. i made this website with my favorite web framework, sveltekit.
-    </p>
-    <p use:makeMoreReadable>
-        i have other web apps that can be found <a href="https://demoose.vercel.app" target="_blank">here</a>.
     </p>
 </section>
 

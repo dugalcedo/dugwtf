@@ -15,6 +15,11 @@
     src: url("/fonts/Syne/SyneMono-Regular.ttf");
 }
 
+@font-face {
+    font-family: "Calling Code";
+    src: url("/fonts/CallingCode-Regular.ttf");
+}
+
 :root {
     --page-padding: 0.3rem;
     @media (width >= 650px) {
@@ -42,7 +47,11 @@ html {
 }
 
 body, button, input, select, option, textarea {
-    font-family: "Syne Mono";
+    font-family: "Calling Code", monospace;
+}
+
+h1, h2, h3 {
+    font-family: "Syne Mono", monospace;
 }
 
 html, body, #app {
@@ -67,8 +76,6 @@ header {
 main {
     flex-grow: 1;
     overflow: auto;
-    border-left: var(--page-padding) solid var(--bg1);
-    border-right: var(--page-padding) solid var(--bg1);
     padding: var(--page-padding);
 }
 
@@ -83,14 +90,11 @@ body, h1, h2, h3, h4, h5, h6, p {
 
 a {
     color: var(--hl);
-    animation: a-flicker 1s infinite step-end;
-
-    &.no-flicker {
-        animation: none !important;
-    }
+    text-decoration-style: dotted;
 
     &:hover {
-        animation: none;
+        color: var(--hc1);
+        text-decoration-style: solid;
     }
 }
 
@@ -109,16 +113,11 @@ a {
 button, .button {
     cursor: pointer;
     background-color: transparent;
-    color: var(--hl);
-    border: 2px outset var(--hl);
+    color: var(--fg3);
+    border: 2px outset var(--bg1);
     font-size: 1em;
     padding: .25em .75em;
 
-    animation: button-flicker 1s infinite step-start;
-
-    &.no-flicker {
-        animation: none !important;
-    }
 
     &.no-button {
         border: 0;
