@@ -1,6 +1,6 @@
 import { moose } from '@dugalcedo/moose/server'
 import { sendMail } from '$lib/server/services/nodemailer'
-import type { CityInGame } from '../../../../stuff/cityguessr/cgTypes'
+import type { CityInGame } from '../../../../(main-site-and-portfolio)/stuff/cityguessr/cgTypes'
 
 type ReportBody = {
     city: CityInGame

@@ -6,6 +6,8 @@ import {
   boolean,
   timestamp,
 } from "drizzle-orm/pg-core";
+import jwt from 'jsonwebtoken'
+import { JWT_SECRET } from "$env/static/private";
 
 export const userTable = pgTable("users", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
@@ -24,3 +26,9 @@ const ADMIN_ROLES = new Set<string | null | undefined>(["dug", "admin"]);
 export const isAdmin = (user: DbUser): boolean => {
   return ADMIN_ROLES.has(user.role);
 };
+
+export const createTokenFromUser = (user: DbUser): string => {
+  return jwt.sign({
+    displayName: user.displayName
+  }, JWT_SECRET)
+}

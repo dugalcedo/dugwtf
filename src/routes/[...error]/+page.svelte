@@ -1,5 +1,5 @@
 <script>
-    import NotFound from "../../components/misc/NotFound.svelte";
+    import NotFound from "$lib/components/misc/NotFound.svelte";
 </script>
 
 <NotFound />
