@@ -3,7 +3,6 @@
     import GuessInterface from "$lib/components/games_genreGuessr/GuessInterface.svelte";
     import Stats from "$lib/components/games_genreGuessr/Stats.svelte";
     import EndOfRound from "$lib/components/games_genreGuessr/EndOfRound.svelte";
-    import Dot from "$lib/components/fun/Dot.svelte";
     import Copy from "$lib/components/ui-thingies/Copy.svelte";
     import GameCodeInput from "$lib/components/games_genreGuessr/GameCodeInput.svelte";
 </script>
@@ -14,7 +13,7 @@
 
 <div id="GG_HEAD">
     <h2>
-        genre<Dot />guessr
+        genreguessr
         {#if gg.gameId}
             <small style="font-size: .7rem;">
                 GAME ID: {gg.gameId}

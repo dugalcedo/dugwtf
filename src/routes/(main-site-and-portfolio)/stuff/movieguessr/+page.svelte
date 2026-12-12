@@ -1,6 +1,5 @@
 <script lang="ts">
     import { mg, startGame, startGameFromCode } from "$lib/stores/gameStores/movieGuessr.svelte";
-    import Dot from "$lib/components/fun/Dot.svelte";
     import MovieGuessrInterface from "$lib/components/games_movieGuessr/MovieGuessrInterface.svelte";
     import EndOfRound from "$lib/components/games_movieGuessr/EndOfRound.svelte";
     import End from "$lib/components/games_movieGuessr/End.svelte";
@@ -17,7 +16,7 @@
 
 <div id="MG_HEAD">
     <h2>
-        MOVIE<Dot />guessr
+        MOVIE.guessr
     </h2>
     <div>
         <Stats />
